@@ -1,0 +1,20 @@
+{
+  "name": "flask_menu",
+  "package": "flask-menu",
+  "version": "1.0.0",
+  "title": "مكتبة flask_menu للغة APL",
+  "description": "مكتبة flask_menu للغة APL. كلمات عربية للغة APL تلف حزمة flask_menu.",
+  "entry": "flask_menu_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "flask-menu"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "flask_menu"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-flask_menu"
+}
